@@ -1,0 +1,97 @@
+{
+  "source": {
+    "name": "Wikimedia Pageviews API",
+    "snapshot_date": "2026-10-31",
+    "period_label": "October 2026",
+    "metric_label": "English Wikipedia pageviews",
+    "snapshot_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia.org/all-access/2026/10/all-days",
+    "captured_at": "2026-12-08T18:30:00+06:00",
+    "mode": "offline-demo"
+  },
+  "topics": [
+    {
+      "slug": "rj-mitte",
+      "title": "RJ Mitte",
+      "rank": 5,
+      "views": 4852914,
+      "article_url": "https://en.wikipedia.org/wiki/RJ_Mitte",
+      "summary": "American actor and disability-rights activist, known for playing Walter White Jr. in Breaking Bad.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/15131-Mayo_Speaker_Series-_RJ_Mitte-0143_%2816531434123%29_%28cropped%29.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:15131-Mayo_Speaker_Series-_RJ_Mitte-0143_(16531434123)_(cropped).jpg",
+        "author": "Texas A&M University–Commerce Marketing Communications Photography",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "facts": {
+        "full_name": ["Как расшифровывается полное имя RJ Mitte?", "Roy Frank Mitte III", ["Robert James Mitte II", "Raymond John Mitte", "Richard Joseph Mitte"]],
+        "nationality": ["Какую национальность указывает источник?", "American", ["Canadian", "British", "Australian"]],
+        "known_for": ["Какая роль стала прорывной для RJ Mitte?", "Walter White Jr.", ["Jesse Pinkman", "Saul Goodman", "Hank Schrader"]],
+        "birthplace": ["Где родился RJ Mitte?", "Jackson, Mississippi", ["Austin, Texas", "Albuquerque, New Mexico", "Los Angeles, California"]],
+        "birth_year": ["В каком году родился RJ Mitte?", "1992", ["1988", "1990", "1995"]],
+        "career_milestone": ["В каком году он переехал в Лос-Анджелес ради актёрских возможностей?", "2006", ["2002", "2008", "2011"]],
+        "primary_role": ["Как источник описывает его общественную деятельность?", "Disability-rights activist", ["Climate scientist", "Film composer", "Sports journalist"]],
+        "achievement": ["В каком сериале он играл с 2008 по 2013 год?", "Breaking Bad", ["Better Call Saul", "The Wire", "Mad Men"]],
+        "notable_group": ["Какой телеканал показывал сериал с его прорывной ролью?", "AMC", ["HBO", "BBC", "NBC"]],
+        "collaborator": ["Кого играл RJ Mitte в семье Уайтов?", "Сына Уолтера Уайта", ["Брата Уолтера Уайта", "Адвоката семьи", "Учителя Уолтера Уайта"]],
+        "style": ["Какой диагноз, по данным источника, ему поставили в три года?", "Cerebral palsy", ["Multiple sclerosis", "Parkinson's disease", "Epilepsy"]]
+      }
+    },
+    {
+      "slug": "patrick-stewart",
+      "title": "Patrick Stewart",
+      "rank": 6,
+      "views": 4796121,
+      "article_url": "https://en.wikipedia.org/wiki/Patrick_Stewart",
+      "summary": "English actor with a stage-and-screen career spanning more than 60 years.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Patrick_Stewart_1999_%28retouch%29.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Patrick_Stewart_1999_(retouch).jpg",
+        "author": "Kingkongphoto / John Mathew Smith",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "facts": {
+        "full_name": ["Как имя актёра указано в источнике?", "Sir Patrick Stewart", ["Sir Peter Stewart", "Patrick Stuart", "Peter Patrick Stewart"]],
+        "nationality": ["Какую национальность указывает источник?", "English", ["Scottish", "American", "Irish"]],
+        "known_for": ["Какого капитана он сыграл во вселенной Star Trek?", "Jean-Luc Picard", ["James T. Kirk", "Benjamin Sisko", "Kathryn Janeway"]],
+        "birthplace": ["Где родился Patrick Stewart?", "Mirfield, England", ["Edinburgh, Scotland", "Cardiff, Wales", "London, England"]],
+        "birth_year": ["В каком году родился Patrick Stewart?", "1940", ["1936", "1945", "1950"]],
+        "career_milestone": ["Сколько лет охватывала его карьера на сцене и экране?", "More than 60 years", ["About 20 years", "About 35 years", "Exactly 50 years"]],
+        "primary_role": ["Какова его основная профессия в источнике?", "Actor", ["Director", "Composer", "Historian"]],
+        "achievement": ["Какую музыкальную награду он получил?", "Grammy Award", ["BRIT Award", "Mercury Prize", "Tony Award"]],
+        "notable_group": ["С какой театральной компанией тесно связана его ранняя карьера?", "Royal Shakespeare Company", ["Royal Ballet", "National Youth Theatre", "Royal Opera"]],
+        "collaborator": ["Кто посвятил его в рыцари за заслуги перед драмой?", "Queen Elizabeth II", ["King Charles III", "Queen Victoria", "Prince Philip"]],
+        "style": ["В каком году он был посвящён в рыцари?", "2010", ["1999", "2005", "2015"]]
+      }
+    },
+    {
+      "slug": "ansel-adams",
+      "title": "Ansel Adams",
+      "rank": 18,
+      "views": 2476784,
+      "article_url": "https://en.wikipedia.org/wiki/Ansel_Adams",
+      "summary": "American landscape photographer and environmentalist known for black-and-white photographs of the American West.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ansel_Adams_and_camera.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ansel_Adams_and_camera.jpg",
+        "author": "J. Malcolm Greany",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+      },
+      "facts": {
+        "full_name": ["Каково полное имя фотографа?", "Ansel Easton Adams", ["Ansel Ernest Adams", "Andrew Easton Adams", "Ansel Edward Adams"]],
+        "nationality": ["Какую национальность указывает источник?", "American", ["Canadian", "British", "Australian"]],
+        "known_for": ["Какими работами он особенно известен?", "Black-and-white photographs of the American West", ["Color street photography of Paris", "Underwater wildlife films", "Abstract oil paintings"]],
+        "birthplace": ["Где родился Ansel Adams?", "San Francisco, California", ["New York City", "Boston, Massachusetts", "Portland, Oregon"]],
+        "birth_year": ["В каком году родился Ansel Adams?", "1902", ["1892", "1912", "1922"]],
+        "career_milestone": ["Какую фотографическую систему он помог разработать?", "Zone System", ["RGB System", "Rule of Thirds", "Daguerreotype"]],
+        "primary_role": ["Какие две роли объединяет источник?", "Landscape photographer and environmentalist", ["Architect and sculptor", "Reporter and editor", "Actor and producer"]],
+        "achievement": ["Какую группу фотографов он помог основать?", "Group f/64", ["Magnum Photos", "Photo-Secession", "Bauhaus"]],
+        "notable_group": ["Что отстаивала Group f/64?", "Sharp focus and full tonal range", ["Soft focus only", "Hand-colored prints", "Instant photography"]],
+        "collaborator": ["С кем Adams разработал Zone System?", "Fred Archer", ["Edward Weston", "Dorothea Lange", "Alfred Stieglitz"]],
+        "style": ["Какой регион США чаще всего связывают с его фотографиями?", "American West", ["New England", "Deep South", "Great Lakes"]]
+      }
+    }
+  ]
+}
