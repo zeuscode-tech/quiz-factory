@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+import calendar
+from datetime import date
 from typing import Any
 
 
@@ -43,7 +45,16 @@ def _question(topic: dict[str, Any], key: str, index: int) -> dict[str, Any]:
     elif key == "snapshot_date":
         prompt = "За какой период сохранена метрика популярности?"
         answer = topic["period_label"]
-        distractors = ["September 2026", "October 2025", "November 2026"]
+        if "snapshot_date" in topic:
+            year, month, _ = map(int, topic["snapshot_date"].split("-"))
+        else:
+            month_name, year_text = answer.split()
+            year, month = int(year_text), list(calendar.month_name).index(month_name)
+        distractors = [
+            date(year - 1, month, 1).strftime("%B %Y"),
+            date(year, month - 1 if month > 1 else 12, 1).strftime("%B %Y") if month > 1 else date(year - 1, 12, 1).strftime("%B %Y"),
+            date(year + 1, month, 1).strftime("%B %Y"),
+        ]
         source = topic["snapshot_url"]
     elif key == "source":
         prompt = "Какой реальный источник использован для метрики популярности?"

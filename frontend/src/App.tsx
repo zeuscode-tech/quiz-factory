@@ -271,7 +271,7 @@ export default function App() {
             </div>}
           </div>)}
         </article>)}</div>
-        <div className="adapt-card"><div><p className="eyebrow">Адаптация темы</p><h3>Вес сложности: {adaptation?.weight ?? 1} / 2</h3><p>{adaptation?.event || 'Исходное значение'} · было {adaptation?.previous_weight ?? 1}, стало {adaptation?.weight ?? 1}.</p><p>{adaptation?.effect || 'Исходный порядок вопросов.'}</p></div><button onClick={() => void resetAdaptation()} disabled={busy}>Сбросить к 1</button></div>
+        <div className="adapt-card"><div><p className="eyebrow">Адаптация порядка</p><h3>Вес порядка: {adaptation?.weight ?? 1} / 2</h3><p>{adaptation?.event || 'Исходное значение'} · было {adaptation?.previous_weight ?? 1}, стало {adaptation?.weight ?? 1}.</p><p>{adaptation?.effect || 'Исходный порядок вопросов.'}</p></div><button onClick={() => void resetAdaptation()} disabled={busy}>Сбросить к 1</button></div>
       </section>}
 
       {view === 'player' && quizzes.length > 0 && (
@@ -293,7 +293,7 @@ export default function App() {
       {view === 'player' && activeQuiz && (
         <section className="section play-section" id="play">
           <div className="play-header"><div><p className="eyebrow">Сейчас играем</p><h2>{activeQuiz.title}</h2></div><button onClick={() => setActiveQuiz(null)} aria-label="Закрыть">×</button></div>
-          <div className="play-adapt">Вес сложности {result?.adaptation.weight ?? activeQuiz.adaptation.weight}/2 · {result ? `${result.adaptation.event}: ${result.adaptation.previous_weight} → ${result.adaptation.weight}. ${result.adaptation.effect}` : activeQuiz.adaptation.effect}</div>
+          <div className="play-adapt">Вес порядка {result?.adaptation.weight ?? activeQuiz.adaptation.weight}/2 · {result ? `${result.adaptation.event}: ${result.adaptation.previous_weight} → ${result.adaptation.weight}. ${result.adaptation.effect}` : activeQuiz.adaptation.effect}</div>
           {!result ? (
             <>
               <div className="questions">
